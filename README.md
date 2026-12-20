@@ -19,11 +19,11 @@ I built Linkly with Node.js, Express.js and MongoDB. Users can create short link
 ## GitHub activity
 
 <!-- stats -->
-**484 contributions** in the year ending 2026-12-20 · [View activity](https://github.com/Akshay1799#year-link-2026)
+**485 contributions** in the year ending 2026-12-20 · [View activity](https://github.com/Akshay1799#year-link-2026)
 
 Public repositories by primary language, excluding forks
 
-JavaScript **7** · TypeScript **5** · CSS **2** · HTML **1**
+JavaScript **8** · TypeScript **5** · CSS **2** · HTML **1**
 <!-- end -->
 
 ## Get in touch
